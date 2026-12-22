@@ -1,5 +1,5 @@
-version=1.28.12
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.12.zip.b64.part
+version=1.28.14
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.14.zip.b64.part
 parts=10
-notes=GUI FPS fixed: tick repaints only meters, LCDs, playhead strip and status instead of redrawing the whole window every frame, LCDs cached, grain clipped to the dirty rect. Routing cables are lively wires now: gravity sag, glow, metal jacks, and bright pulses flowing source to destination (amber for sidechain).
-sha256=5fd7108ecac2be1f8290a8ffd6fb0652f8ec8dc0238e68240a26f5db3cffb37e
+notes=Mixer fader fixed: cap stays fully inside the slot and clickable at zero, grab offset preserved so it never jumps or sticks at the bottom, slot click applies immediately, Shift-drag/wheel = fine, narrow repaint so dragging glides smooth. Routing switch is an FL-style down arrow now. Routing cable light slowed a bit (1.65s pulses, slower breathing glow).
+sha256=a75342754956b6a8323a1850a2643e23e15c3bec203f158dbf07b5f67554ba84
