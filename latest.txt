@@ -1,5 +1,5 @@
-version=1.28.11
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.11.zip.b64.part
+version=1.28.12
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.12.zip.b64.part
 parts=10
-notes=Update check fixed for real: asks GitHub two ways and takes the newest answer, versioned download files that can never be stale-cached, checksum verified before install. Includes the neon smooth playhead.
-sha256=6e0695c040e137e48401576f5234c3c1a58495c82d7558822c2aa8baf72b2adf
+notes=GUI FPS fixed: tick repaints only meters, LCDs, playhead strip and status instead of redrawing the whole window every frame, LCDs cached, grain clipped to the dirty rect. Routing cables are lively wires now: gravity sag, glow, metal jacks, and bright pulses flowing source to destination (amber for sidechain).
+sha256=5fd7108ecac2be1f8290a8ffd6fb0652f8ec8dc0238e68240a26f5db3cffb37e
