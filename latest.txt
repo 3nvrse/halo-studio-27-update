@@ -1,5 +1,5 @@
-version=1.28.9
+version=1.28.10
 url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
 parts=10
-notes=FL-real depth on Matte Studio: soft shadows, recessed meter wells, smooth eased meters, track-color playlist lanes with grid over tint and under clips.
-sha256=f051641baf980616351a166866fdea5b60abc79641284be649de8627d642b4ea
+notes=Neon playhead that glides smooth: sub-pixel anti-aliased mint glow line, wall-clock timing between audio blocks, narrow-strip repaint so frames don't drop.
+sha256=082c9dd28d68a4833ebc947979507a077e4f8347c1385eaa1e8ebd0e64977f33
