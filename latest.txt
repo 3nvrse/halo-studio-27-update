@@ -1,5 +1,5 @@
-version=1.28.16
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.16.zip.b64.part
+version=1.28.17
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.17.zip.b64.part
 parts=10
-notes=Platform preview button on Master: click cycles Instagram, SoundCloud, YouTube, off. Measures your song loudness and plays it at each platform level (about -14 LUFS, YouTube down only) with codec color. Hear-only, export unchanged.
-sha256=319bd85633edf68587335a0aad606b17cdac0ebb8a10eb4e3cec014a825d26b0
+notes=Platform preview on Master (Instagram / SoundCloud / YouTube loudness + codec, hear-only) and 24-bit WAV export option (Export, Yes = 24-bit).
+sha256=06621b888ebb509f1f945b3fe148437082a036a53150241596d2f4adb25d2c5d
