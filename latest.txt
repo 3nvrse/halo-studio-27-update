@@ -1,5 +1,5 @@
-version=1.28.4
+version=1.28.5
 url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
 parts=10
-notes=Mixer numbers neat + update check no longer fooled by GitHub cache.
-sha256=83df280c04c48e6a0bdf113c5bb4bffec5076ededd110934111e27836c7aa67f
+notes=UPDATE button fixed - hover/checking feedback, popups in front, never feels dead.
+sha256=7ef6d0429e87e30362ba69441afc1bf3f814d125b01aeeec44438db3eae3aba6
