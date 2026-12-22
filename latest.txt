@@ -1,5 +1,5 @@
-version=1.28.14
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.14.zip.b64.part
+version=1.28.15
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.15.zip.b64.part
 parts=10
-notes=Mixer fader fixed: cap stays fully inside the slot and clickable at zero, grab offset preserved so it never jumps or sticks at the bottom, slot click applies immediately, Shift-drag/wheel = fine, narrow repaint so dragging glides smooth. Routing switch is an FL-style down arrow now. Routing cable light slowed a bit (1.65s pulses, slower breathing glow).
-sha256=a75342754956b6a8323a1850a2643e23e15c3bec203f158dbf07b5f67554ba84
+notes=Routing wire flow slowed down more: light pulses take 2.6s source to destination for a slow flow, glow breathes slower too.
+sha256=fba3c507d0e7e05d12fc787a65609fd1b62054a0cc443e791ab66a9f09a2fbe5
