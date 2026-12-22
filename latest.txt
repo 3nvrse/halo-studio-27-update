@@ -1,5 +1,5 @@
-version=1.28.15
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.15.zip.b64.part
+version=1.28.16
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.16.zip.b64.part
 parts=10
-notes=Routing wire flow slowed down more: light pulses take 2.6s source to destination for a slow flow, glow breathes slower too.
-sha256=fba3c507d0e7e05d12fc787a65609fd1b62054a0cc443e791ab66a9f09a2fbe5
+notes=Platform preview button on Master: click cycles Instagram, SoundCloud, YouTube, off. Measures your song loudness and plays it at each platform level (about -14 LUFS, YouTube down only) with codec color. Hear-only, export unchanged.
+sha256=319bd85633edf68587335a0aad606b17cdac0ebb8a10eb4e3cec014a825d26b0
