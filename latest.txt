@@ -1,5 +1,5 @@
-version=1.28.7
+version=1.28.8
 url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
 parts=10
-notes=Windowed mixer stays neat - strips keep readable size, extra inserts scroll, scale numbers spaced. Updater leaves no shortcut/files, reopens updated.
-sha256=5080bdc403d2cf0028f5cc066da65de12d031e284e6675b0efd451d1d3ce5298
+notes=Texture 1 Matte Studio applied - flat charcoal panels, soft grain, no shine anywhere.
+sha256=f44c9ffef27849e94a4894d97ee48603af961e63f872ddb8f239b19e39afc7b3
