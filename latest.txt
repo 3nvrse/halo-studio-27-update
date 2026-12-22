@@ -1,5 +1,5 @@
-version=1.28.18
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.18.zip.b64.part
+version=1.28.19
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.19.zip.b64.part
 parts=10
-notes=Tron knobs everywhere (mixer, plugin editors, routing): black disc, neon ring, white-hot indicator line with no dot, lined up exactly with the light. No outside circuit lines (clutter).
-sha256=327f14eca27744d4140cc96852f9a59057666fcbae5799d8ee56fb319a342b43
+notes=Scroll wheel over a plugin slot moves it up/down the chain (wheel up = earlier, down = later); wheel over empty inspector space still scrolls the slot list. Mixer fader soft-snaps at the 0 dB line (brighter tick, green when snapped), pull through freely, Shift fine-drag has no snap.
+sha256=ed0b4551f0b93df1b0cf4a3646aca65df96a8bbf3a238d7133af427d16fb40cf
