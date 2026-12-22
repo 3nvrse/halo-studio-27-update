@@ -1,5 +1,5 @@
-version=1.28.6
+version=1.28.7
 url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
 parts=10
-notes=Mixer matches the preview - wide strips, tall meters, big scale numbers. Faster GUI. Updater installs in place, no files on Desktop/Downloads.
-sha256=8b3c437d57f32ef6f67adf868992bf872f156c3d42f8320c2659d86ca7a409e3
+notes=Windowed mixer stays neat - strips keep readable size, extra inserts scroll, scale numbers spaced. Updater leaves no shortcut/files, reopens updated.
+sha256=5080bdc403d2cf0028f5cc066da65de12d031e284e6675b0efd451d1d3ce5298
