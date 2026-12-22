@@ -1,5 +1,5 @@
-version=1.28.17
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.17.zip.b64.part
+version=1.28.18
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.18.zip.b64.part
 parts=10
-notes=Platform preview on Master (Instagram / SoundCloud / YouTube loudness + codec, hear-only) and 24-bit WAV export option (Export, Yes = 24-bit).
-sha256=06621b888ebb509f1f945b3fe148437082a036a53150241596d2f4adb25d2c5d
+notes=Tron knobs everywhere (mixer, plugin editors, routing): black disc, neon ring, white-hot indicator line with no dot, lined up exactly with the light. No outside circuit lines (clutter).
+sha256=327f14eca27744d4140cc96852f9a59057666fcbae5799d8ee56fb319a342b43
