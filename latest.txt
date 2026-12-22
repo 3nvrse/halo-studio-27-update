@@ -1,5 +1,5 @@
-version=1.28.20
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.20.zip.b64.part
+version=1.28.21
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.21.zip.b64.part
 parts=10
-notes=Faders fixed: every fader (Master too) starts exactly on the 0.0 dB line; labeled +3/0/-6/-12/-24 scale at true cap heights with a real dB taper, recessed track, gripped cap whose center line turns green on 0, snap/reset/wheel all land on the same 0 line. Top OUT meter is smaller now.
-sha256=e19d1e8f94b2536c40a5a69e654d2cfc5ecd0fd86e87b0c37662cbfab26adeb1
+notes=Narrower mixer tracks (232 wide, cap 252, still readable, more inserts fit). Plugin insert boxes bigger and stand out (tall accent-outlined FX slots, bold names). Floating mixer: FLOAT button or drag the mixer header up - draggable window over the playlist, playlist keeps full height, corner grip resizes, DOCK puts it back.
+sha256=b62503febe66273988fb8e28f73199c7ce94db26153485c5c9ee22d68f687ac4
