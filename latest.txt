@@ -1,5 +1,5 @@
-version=1.28.10
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
+version=1.28.11
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.11.zip.b64.part
 parts=10
-notes=Neon playhead that glides smooth: sub-pixel anti-aliased mint glow line, wall-clock timing between audio blocks, narrow-strip repaint so frames don't drop.
-sha256=082c9dd28d68a4833ebc947979507a077e4f8347c1385eaa1e8ebd0e64977f33
+notes=Update check fixed for real: asks GitHub two ways and takes the newest answer, versioned download files that can never be stale-cached, checksum verified before install. Includes the neon smooth playhead.
+sha256=6e0695c040e137e48401576f5234c3c1a58495c82d7558822c2aa8baf72b2adf
