@@ -1,5 +1,5 @@
-version=1.28.5
+version=1.28.6
 url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
 parts=10
-notes=UPDATE button fixed - hover/checking feedback, popups in front, never feels dead.
-sha256=7ef6d0429e87e30362ba69441afc1bf3f814d125b01aeeec44438db3eae3aba6
+notes=Mixer matches the preview - wide strips, tall meters, big scale numbers. Faster GUI. Updater installs in place, no files on Desktop/Downloads.
+sha256=8b3c437d57f32ef6f67adf868992bf872f156c3d42f8320c2659d86ca7a409e3
