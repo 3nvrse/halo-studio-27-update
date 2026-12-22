@@ -1,5 +1,5 @@
-version=1.28.2
+version=1.28.3
 url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
 parts=10
-notes=Auto-update live from GitHub. MONO on Master, readable mixer meter numbers.
-sha256=ddc00beb599ae2c95df45ef3b200a672c2f0374b24a7c8fd0dc6f08ea8ced6a5
+notes=Mixer numbers neat: wider strips, clean 0/-6/-12/-24 scale column.
+sha256=bacf15b6715f8455b2f217632d8d8c649b664bde36ed44497ecf9d4b08da4e12
