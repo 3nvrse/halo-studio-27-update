@@ -1,5 +1,5 @@
-version=1.28.3
+version=1.28.4
 url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27.zip.b64.part
 parts=10
-notes=Mixer numbers neat: wider strips, clean 0/-6/-12/-24 scale column.
-sha256=bacf15b6715f8455b2f217632d8d8c649b664bde36ed44497ecf9d4b08da4e12
+notes=Mixer numbers neat + update check no longer fooled by GitHub cache.
+sha256=83df280c04c48e6a0bdf113c5bb4bffec5076ededd110934111e27836c7aa67f
