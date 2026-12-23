@@ -1,5 +1,5 @@
-version=1.29.0
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.29.0.zip.b64.part
+version=1.29.1
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.29.1.zip.b64.part
 parts=10
-notes=Silent auto-update: Halo checks on launch and every 6 hours, downloads and verifies in the background, installs when you close it. No UPDATE click needed after this one. Windows x64 only.
-sha256=c17ea4fa812d84379ba9e4d063c90e1fc01e1348b9a7e317fd3321269c9b7df0
+notes=Whole-DAW FL visual tuning: blue-grey matte panels, crisp 3px bevels and dark hairlines across playlist, piano roll, channel rack, browser, top bar, mixer, inspector, plugin windows, menus and dialogs. Layout, audio, routing and silent auto-update unchanged. Windows x64 only.
+sha256=7545b3c150bdd73e97eac9bb9889d2d91745e3e4fc7d5404063d488bd8b1d5b1
