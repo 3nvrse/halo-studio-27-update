@@ -1,5 +1,5 @@
-version=1.28.37
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.37.zip.b64.part
+version=1.28.38
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.38.zip.b64.part
 parts=10
-notes=Vertical playlist scroll: wheel over the playlist or drag the scrollbar on its right edge (Shift+wheel = timeline sideways, Ctrl+wheel = zoom); rows keep a readable height instead of crushing. Clicking an empty lane no longer makes a track - only the empty header on the left (or the +) does. Rename only by double-clicking directly on the track header name.
-sha256=e9df823f97aa79f7d15aecb537e43df719d56ea1c4729e73802c31f91d183805
+notes=Sinc resampling is in: Audio panel SINC POINTS 16-512, default 512 (highest quality), used for clip playback, import and recording conversion, anti-aliased when downsampling. Plus High priority and Safe overloads toggles in Audio (both default ON, apply live, saved).
+sha256=76ddbf5e5b907823438b60572d4ccc1c39fad45cb3bc5090b07b983c2ce259c4
