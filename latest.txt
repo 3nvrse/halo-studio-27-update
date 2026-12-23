@@ -1,5 +1,5 @@
-version=1.28.85
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.85.zip.b64.part
+version=1.28.86
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.86.zip.b64.part
 parts=10
-notes=Drag the mixer around the DAW: drag its header to float/move it, FLOAT/DOCK button, double-click header, drag to bottom to dock, corner grip resizes, position remembered. Routing cable reacts to click speed: faster jack clicks = more sway/bounce. Inspector IN dropdown monitoring modes When armed / On / Off per track; Monitor stays on the top bar too.
-sha256=beba72150275004af3037e5cf50b4606be69987d19466e7fcf4396cfccc0733a
+notes=Routed mono input levels fixed: default 0 dB fader now passes audio at true unity, so a track routed into another track at default settings meters the same level on both tracks (was losing about 1.4 dB per routed hop).
+sha256=3024940c1012b1ab14a6ef7daf94b8a3269e340a62a28f5cf48cd6207afbf374
