@@ -1,5 +1,5 @@
-version=1.28.23
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.23.zip.b64.part
+version=1.28.24
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.24.zip.b64.part
 parts=10
-notes=SEND knob removed from the top of the mixer tracks. PAN is the only knob on top now, STEREO is a small knob on the left side of the meter (drag it, double-click resets), and the names under the knobs are gone. Routing still works with the arrow + knob under each strip.
-sha256=a9be692b455b25908667a82e4016160ecbe4a9560130bfcb889a41f433026717
+notes=Drag the right edge of any mixer track to resize every track (200-380px, saved for next open; double-click the edge for auto size). The fader no longer covers the meter on narrow tracks. All drags are smoother - only the area you are dragging repaints.
+sha256=caaae0267e622c3c248c6025de98d6688e492f3bd42089f6368446c4761258cc
