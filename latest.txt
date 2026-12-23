@@ -1,5 +1,5 @@
-version=1.28.64
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.64.zip.b64.part
+version=1.28.65
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.65.zip.b64.part
 parts=10
-notes=Loop markers hidden until Loop ON (region remembered), Loop OFF plays whole timeline ignoring markers. Top-bar lime positional playhead line following playlist playhead with loop region segment. Smoother movement: vsync-aligned frame pacing at monitor Hz, one paint pass per frame, synchronous present, idle meters no longer repaint at 144Hz, cable animates every refresh, smooth glide playlist/horizontal scroll, playhead hold-drag glides with hand no snap jumping (subtle beat snap on release, Alt exact), drag/wheel narrow repaints.
-sha256=80ac965f9317f9f72b63b48c80eb59ccfbdb1016ae5556a7581a636c5a8e962a
+notes=URGENT freeze fix: removed synchronous UpdateWindow from 144Hz tick that saturated UI thread and showed loading ring / blocked clicks. Normal arrow cursor forced in client, autosave off UI thread, meter invalidations coalesced when paint pending.
+sha256=cca69031dc3b9de040f4e887ac8f3d947182c74a4b3e3981a195f592623a2f60
