@@ -1,5 +1,5 @@
-version=1.28.75
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.75.zip.b64.part
+version=1.28.76
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.76.zip.b64.part
 parts=10
-notes=De-grain: smooth gradient panels, 1px bevel, no brush streaks/grain
-sha256=04eea89b942f5c99cf613a22cd6bc123471ff4f8a091130366c9a88ae766cd22
+notes=Mixer responsive resizing: wide look preserved, strips never squeeze below 140px when narrow, fewer inserts + horizontal scroll, inspector 240-320px, cables preserved.
+sha256=f3c89f7a1885f2d4edc08b4ccc3acb9309d7b4348eb7e57462fbf2953f5f6e05
