@@ -1,5 +1,5 @@
-version=1.28.97
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.97.zip.b64.part
+version=1.28.99
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.99.zip.b64.part
 parts=10
-notes=Plugin chunk state: VST2 plugins that support program chunks now save and restore their exact internal state in projects (parameters remain as fallback). Plus Direct2D 1.3/everywhere rendering. Windows x64 only.
-sha256=f65a140c66994de5416eb223691b9f401d734f90c8fcefbc1a151e97d9dcb2ff
+notes=PDC plugin delay compensation, plugin crash guard (auto-bypass), VST3 hosting, project format versioning safety. Windows x64 only.
+sha256=87a3e07325d87a8c5a1ef47d2b033151e9c38ffb72036f267c1395775e36fe72
