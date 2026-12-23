@@ -1,5 +1,5 @@
-version=1.28.68
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.68.zip.b64.part
+version=1.28.70
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.70.zip.b64.part
 parts=10
-notes=Removed M button from playlist headers (green button is mute, S solo kept). Inspector IN and OUT labels exact, recording mode dropdown arrow beside IN: External only, External and mixer input, Post FX, Post level and panning - tap points work in audio path and persist per track.
-sha256=00fc6bd2086c7b135b4e0f5c3b7a34cecdb7e01a2820d795a522df7e17223bb2
+notes=Color wheel in inspector and right-click menu of every mixer track, Master, and playlist header: choose any color for track/clip/strip. IN dropdown Mono 1/Mono 2/Stereo/None, OUT dropdown Interface/None in inspector.
+sha256=fb824630cb549b1b45a491c5f17ade3bc96e9ea3603898cd42a8db2bb3f8419d
