@@ -1,5 +1,5 @@
-version=1.28.53
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.53.zip.b64.part
+version=1.28.54
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.54.zip.b64.part
 parts=10
-notes=FL-study look + working menus + jack click route/unroute (no arrow pill)
-sha256=d8a08ea6d8bb1960b2fa5d700a170758bbe22df3d755379a44d4587421093e74
+notes=Lively hanging routing cable: physics sway and sag bounce when plugged in, level changes, or window resizes; subtle idle drift, plugs seated, glow by send level. Look, menus, jack clicks and waveforms unchanged.
+sha256=ca083a22291591a957b54bd792e1bedacbeb236c0cdb41f5d56f8b712ce22ffd
