@@ -1,5 +1,5 @@
-version=1.28.60
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.60.zip.b64.part
+version=1.28.61
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.61.zip.b64.part
 parts=10
-notes=Preview v12 match + loop region (orange ruler bar, drag handles/move/select, snap beats, Loop repeats region, default whole song) + playhead drag (grab line/ruler, snap beat Alt free, audio follows, stops clean at end) + glow only while playing no trails.
-sha256=a819984ddfa8c989e62efd0c4a310059cc03b95af69e837f9dfbd7f31cdd586e
+notes=Smooth interpolated playhead + hold-drag scrub both ways release resumes snap beat Alt free; loop only from Loop button markers set region; mixer windowed reflow; meter+fader inner light hot core; FX slots plain Slot 1..; preview v12 match, loop region, glow only playing no trails.
+sha256=317e5daa746b77cf2dfce2e4b76cc6fedbbdf546b3280b7b6308376a5ef797eb
