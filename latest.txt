@@ -1,5 +1,5 @@
-version=1.28.39
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.39.zip.b64.part
+version=1.28.40
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.40.zip.b64.part
 parts=10
-notes=Position the playhead from the top bar: drag the BAR.BEAT song-position LCD left/right to scrub (snaps to beats, Shift = 16ths), wheel over it steps a beat (Shift+wheel = a bar), double-click to type a bar. Includes v1.28.38 sinc resampling 16-512 (default 512) + High priority / Safe overloads toggles.
-sha256=82e0c677eb100b72f8f6122c04d76913aa436495293b342b27d350082e9ef203
+notes=Convert button in the top bar: convert a YouTube video you own / have rights to into WAV or MP3, saved to Documents\3nvrse DAW\converted and dropped on a track. Plus fix: a file dropped on a playlist lane always lands where dropped and is always hearable - routing/output repaired on drop if that track had no working path to the interface.
+sha256=eb8e74d0890616471e7e8a4da2226d65420bf4dde367d31f4680fd0dd7ba39cd
