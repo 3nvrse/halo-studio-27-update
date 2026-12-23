@@ -1,5 +1,5 @@
-version=1.28.81
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.81.zip.b64.part
+version=1.28.82
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.82.zip.b64.part
 parts=10
-notes=Black space under fader fixed: neon fader fill now runs to bottom of slot instead of stopping at cap travel. Numbers/cables/audio untouched.
-sha256=4deb115799bae3bc1ffd3c4a3c9d2416d32e7d9370be6d88a1cca4b4baac2ba0
+notes=SEP knob/fader overlap fixed, buttons/meters/fader trimmed aligned no overlap or leftover background, white box around insert names removed.
+sha256=fe83dbce65bac66d6078d07e13cbb3ebc935e690a513f8e6fbed739303dbb745
