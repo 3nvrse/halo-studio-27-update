@@ -1,5 +1,5 @@
-version=1.28.43
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.43.zip.b64.part
+version=1.28.44
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.44.zip.b64.part
 parts=10
-notes=Convert progress card + download fixes
-sha256=31da56a5bbe39cb34dad3edd33a3b3ea342480ce2370a649be38cd83851a78b6
+notes=Convert age-restricted with your own signed-in YouTube session
+sha256=e37aa77205907d6c17ab9e215ec1cd603f3cc46571e012efb8441c9a3f3f4b92
