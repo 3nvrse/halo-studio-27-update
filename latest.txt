@@ -1,5 +1,5 @@
-version=1.28.94
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.94.zip.b64.part
+version=1.28.95
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.95.zip.b64.part
 parts=10
-notes=FL-quality mixer + Direct2D rendering: compact strips (46px inserts, 64px Master) in FL order - color bar, track number, vertical title, mute LED above PAN, PAN dial, bay with two smooth L/R meter columns in the top 70px under glass sheen, metallic fader cap below the meters, invert phase, swap stereo, SEP, disable-FX lamp, latency clock (PDC not available yet), record arm, -inf readout, send switch, neon cable tray. Mixer scales as one unit (0.6 floor then scroll). Inspector Slot 1-Slot 5 with Audio Input/Output. Mixer visuals now render with Direct2D anti-aliased gradients (automatic GDI fallback). Windows x64 only, 48kHz/24-bit/32-bit float.
-sha256=7019ccd3d49041bcbccca561eea7ffca12b60934e01b19ff7908aaf3507975c9
+notes=Direct2D 1.3 renderer upgrade: Factory3/DeviceContext2 gradient-mesh glass, additive LED glow, DirectWrite PAN/SEP captions and track numbers, automatic fallback to previous Direct2D/GDI rendering. Same FL mixer layout, hitboxes, scale-as-one-unit, Slot 1-Slot 5 inspector, neon cables. Windows x64 only, 48kHz/24-bit/32-bit float.
+sha256=e4317813169c90d9e562e058c76182534ce354d0e9f4067ee1e504594312918a
