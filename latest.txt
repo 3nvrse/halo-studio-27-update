@@ -1,5 +1,5 @@
-version=1.28.59
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.59.zip.b64.part
+version=1.28.60
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.60.zip.b64.part
 parts=10
-notes=Preview v12 match: white BPM + lime position LCD centered, loop/Key/Autosaved clutter gone, short playlist rows neutral lanes grid through, thin cream waveform, Master+10 inserts fill mixer (ghost strips, click to add), no FX boxes, jacks+cable integrated at strip bottom, clean inspector big color circles IN plain slots green lights OUT bottom, no INFO line. Playhead glow only while playing, no trails.
-sha256=b4014bf0507277d875e7165f693562cd1cf9eb538826204d6e959d8290e773a3
+notes=Preview v12 match + loop region (orange ruler bar, drag handles/move/select, snap beats, Loop repeats region, default whole song) + playhead drag (grab line/ruler, snap beat Alt free, audio follows, stops clean at end) + glow only while playing no trails.
+sha256=a819984ddfa8c989e62efd0c4a310059cc03b95af69e837f9dfbd7f31cdd586e
