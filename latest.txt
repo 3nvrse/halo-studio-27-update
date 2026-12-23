@@ -1,5 +1,5 @@
-version=1.28.21
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.21.zip.b64.part
+version=1.28.23
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.23.zip.b64.part
 parts=10
-notes=Narrower mixer tracks (232 wide, cap 252, still readable, more inserts fit). Plugin insert boxes bigger and stand out (tall accent-outlined FX slots, bold names). Floating mixer: FLOAT button or drag the mixer header up - draggable window over the playlist, playlist keeps full height, corner grip resizes, DOCK puts it back.
-sha256=b62503febe66273988fb8e28f73199c7ce94db26153485c5c9ee22d68f687ac4
+notes=SEND knob removed from the top of the mixer tracks. PAN is the only knob on top now, STEREO is a small knob on the left side of the meter (drag it, double-click resets), and the names under the knobs are gone. Routing still works with the arrow + knob under each strip.
+sha256=a9be692b455b25908667a82e4016160ecbe4a9560130bfcb889a41f433026717
