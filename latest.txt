@@ -1,5 +1,5 @@
-version=1.28.54
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.54.zip.b64.part
+version=1.28.55
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.55.zip.b64.part
 parts=10
-notes=Lively hanging routing cable: physics sway and sag bounce when plugged in, level changes, or window resizes; subtle idle drift, plugs seated, glow by send level. Look, menus, jack clicks and waveforms unchanged.
-sha256=ca083a22291591a957b54bd792e1bedacbeb236c0cdb41f5d56f8b712ce22ffd
+notes=Solid mixer boxes, top MASTER bar removed, metronome + play + click-to-unroute fixes
+sha256=6b3998e282e91ec624cb6881ddb8e5a58a58e2af5b11c86e9f620307473cac6a
