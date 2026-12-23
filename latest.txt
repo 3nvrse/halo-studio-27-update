@@ -1,5 +1,5 @@
-version=1.28.80
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.80.zip.b64.part
+version=1.28.81
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.81.zip.b64.part
 parts=10
-notes=Copilot fader tweak applied: softer fader glow bloom + controlled cap bevel highlight, on neon LCD-style meter/fader glow. Numbers untouched, cables/audio preserved.
-sha256=0272d4a3f0408ae9c1cc502fac5208156b72a019ee01900370ee6df67e08afd8
+notes=Black space under fader fixed: neon fader fill now runs to bottom of slot instead of stopping at cap travel. Numbers/cables/audio untouched.
+sha256=4deb115799bae3bc1ffd3c4a3c9d2416d32e7d9370be6d88a1cca4b4baac2ba0
