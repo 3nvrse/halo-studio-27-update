@@ -1,5 +1,5 @@
-version=1.28.47
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.47.zip.b64.part
+version=1.28.48
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.48.zip.b64.part
 parts=10
-notes=Convert SIGNIN fix: uses your normal Edge YouTube sign-in (Google blocked the fresh profile), no sign-in window if already signed in
-sha256=6d890a33723e8c4af5876b4230a59734f9aa1df851f2020c09fbbca4a4b9038e
+notes=Convert SIGNIN detection fix: Halo now finds your Edge YouTube sign-in (checks every Edge profile, re-checks while Edge saves it)
+sha256=e49787c52fe3f27a81ab9da7e7596d323c9baf79f048e59a501112163a0f30ad
