@@ -1,5 +1,5 @@
-version=1.28.25
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.25.zip.b64.part
+version=1.28.26
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.26.zip.b64.part
 parts=10
-notes=Meter numbers no longer cover the buttons. Scale numbers stay in their own column beside the meter, shrink on narrow tracks, and drop out on short meters instead of stacking over the M/S, MONO/PREVIEW and FX buttons - buttons now redraw on top after every meter repaint.
-sha256=3503215b7da60dcf98369af532b858c523a069824f85c26ec107cd97757be936
+notes=Butter drags: floating mixer moves as a cached picture, every drag repaints only what it touches, native DPI sharpness (no stretch blur).
+sha256=3b07fd450d4d3580439f59d1c1bc47d1c544559d548a56c5926258316e6eee22
