@@ -1,5 +1,5 @@
-version=1.28.90
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.90.zip.b64.part
+version=1.28.93
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.93.zip.b64.part
 parts=10
-notes=Mixer chrome micro-details: condensed typography (Roboto Condensed/Arial Narrow/Segoe UI) on strip headers, PAN/WID, dB scales and slot titles; numeric readouts in recessed #181D21 wells; active-only routing cables - selected/hovered strip bright green 1.75px, others dimmed to 22%, arrow + send-level ring on active sockets; selected strip #3E4850 with 1px #5D6B76 border, inactive #343D44 with #181D21 hairlines, square mute LED above PAN. Includes v1.28.89 atomic save. 5-slot rack, meter 42, fader caps, PAN/SEP and all audio untouched.
-sha256=f18b08c251b0c43798f15c4456c98ef341d7c056e81bdc20608d88b6d974b2c0
+notes=Master pass: compact FL mixer strips (46px inserts, 64px Master) in locked MixerStripLayout order - color bar, vertical title, PAN, unified smooth-meter fader bay (no segments, no brown zones, no per-strip dB numbers), SEP below bay, oval mute LED, -inf readout, send-jack cable tray. Inspector Slot 1-Slot 5. Windows x64 (Win64) only. 15ms parameter smoothing on faders/pan/sep/sends, 5ms equal-power take-lane splice crossfade, Enter/B razor/P pencil/M mute/S solo shortcuts, Alt+drag bypasses grid snap. Audio stays 48kHz/24-bit record/32-bit float.
+sha256=27ab7cd05ea39afa6f1db215aee644bdd2943b3523166de3b3dbe5c0fa84a546
