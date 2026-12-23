@@ -1,5 +1,5 @@
-version=1.28.65
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.65.zip.b64.part
+version=1.28.66
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.66.zip.b64.part
 parts=10
-notes=URGENT freeze fix: removed synchronous UpdateWindow from 144Hz tick that saturated UI thread and showed loading ring / blocked clicks. Normal arrow cursor forced in client, autosave off UI thread, meter invalidations coalesced when paint pending.
-sha256=cca69031dc3b9de040f4e887ac8f3d947182c74a4b3e3981a195f592623a2f60
+notes=Playhead position line moved inside BAR-BEAT position display in top bar (not under it), follows playlist playhead smooth. Playhead hold-drag near playlist edge auto-scrolls slowly both directions into off-screen bars.
+sha256=7835986e79732d13fd08cda8d847f24fe69e62fb858fe8944db5ab1f91f958e6
