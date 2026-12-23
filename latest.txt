@@ -1,5 +1,5 @@
-version=1.28.82
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.82.zip.b64.part
+version=1.28.83
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.83.zip.b64.part
 parts=10
-notes=SEP knob/fader overlap fixed, buttons/meters/fader trimmed aligned no overlap or leftover background, white box around insert names removed.
-sha256=fe83dbce65bac66d6078d07e13cbb3ebc935e690a513f8e6fbed739303dbb745
+notes=PAN and SEP/WID knobs as bright as mixer fader (same neon), BPM number centered in its box.
+sha256=4fba563b976763fa68eef5789076123f2f16998b3a6ac9ba3e594c928284a6e5
