@@ -1,5 +1,5 @@
-version=1.28.28
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.28.zip.b64.part
+version=1.28.29
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.29.zip.b64.part
 parts=10
-notes=No letters or buttons overlapping at any size: header buttons scale to the window with short labels, track name and M/S/arm never collide (short rows put buttons beside the name), OUT/autosave labels moved clear, mixer header info only shows when it fully fits, audio/AI panels fit above the status bar with rows that shrink on short windows, browser/rack rows keep clear of footers and buttons, and all single-line text ellipsizes inside its own box.
-sha256=b22d18b996e6b09aedd8f9bd9618bb62082572b0c81a99a83944195dc92d8cfc
+notes=Send knobs removed: click the plug to send, drag the plugged-in jack light for level with the percentage on top of it (lights up while you move it, 0% = sidechain), right-click plug to unplug, double-left plug for sidechain. Pan/stereo knob percentage shows while moving. UPDATE/Undo/Redo buttons resized to fill their header area.
+sha256=7bc6d82935364fccd902e9a461af5e6e9c31c74524e0da3209755a6e915d232a
