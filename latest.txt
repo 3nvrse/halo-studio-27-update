@@ -1,5 +1,5 @@
-version=1.28.93
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.93.zip.b64.part
+version=1.28.94
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.94.zip.b64.part
 parts=10
-notes=Master pass: compact FL mixer strips (46px inserts, 64px Master) in locked MixerStripLayout order - color bar, vertical title, PAN, unified smooth-meter fader bay (no segments, no brown zones, no per-strip dB numbers), SEP below bay, oval mute LED, -inf readout, send-jack cable tray. Inspector Slot 1-Slot 5. Windows x64 (Win64) only. 15ms parameter smoothing on faders/pan/sep/sends, 5ms equal-power take-lane splice crossfade, Enter/B razor/P pencil/M mute/S solo shortcuts, Alt+drag bypasses grid snap. Audio stays 48kHz/24-bit record/32-bit float.
-sha256=27ab7cd05ea39afa6f1db215aee644bdd2943b3523166de3b3dbe5c0fa84a546
+notes=FL-quality mixer + Direct2D rendering: compact strips (46px inserts, 64px Master) in FL order - color bar, track number, vertical title, mute LED above PAN, PAN dial, bay with two smooth L/R meter columns in the top 70px under glass sheen, metallic fader cap below the meters, invert phase, swap stereo, SEP, disable-FX lamp, latency clock (PDC not available yet), record arm, -inf readout, send switch, neon cable tray. Mixer scales as one unit (0.6 floor then scroll). Inspector Slot 1-Slot 5 with Audio Input/Output. Mixer visuals now render with Direct2D anti-aliased gradients (automatic GDI fallback). Windows x64 only, 48kHz/24-bit/32-bit float.
+sha256=7019ccd3d49041bcbccca561eea7ffca12b60934e01b19ff7908aaf3507975c9
