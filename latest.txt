@@ -1,5 +1,5 @@
-version=1.28.38
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.38.zip.b64.part
+version=1.28.39
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.39.zip.b64.part
 parts=10
-notes=Sinc resampling is in: Audio panel SINC POINTS 16-512, default 512 (highest quality), used for clip playback, import and recording conversion, anti-aliased when downsampling. Plus High priority and Safe overloads toggles in Audio (both default ON, apply live, saved).
-sha256=76ddbf5e5b907823438b60572d4ccc1c39fad45cb3bc5090b07b983c2ce259c4
+notes=Position the playhead from the top bar: drag the BAR.BEAT song-position LCD left/right to scrub (snaps to beats, Shift = 16ths), wheel over it steps a beat (Shift+wheel = a bar), double-click to type a bar. Includes v1.28.38 sinc resampling 16-512 (default 512) + High priority / Safe overloads toggles.
+sha256=82e0c677eb100b72f8f6122c04d76913aa436495293b342b27d350082e9ef203
