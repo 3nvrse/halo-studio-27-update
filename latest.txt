@@ -1,5 +1,5 @@
-version=1.28.34
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.34.zip.b64.part
+version=1.28.35
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.35.zip.b64.part
 parts=10
-notes=25 FX slots on every mixer track (Master too) - wheel over the empty slots to scroll all 25, inspector shows how many are used. Also: right-click the plug for sidechain mode and the level still drags up/down in that mode, percentage on top is the real sidechain level.
-sha256=80f8da608b2762a8e6753f4607a9602ce1b82525c94a2bdfb2599a01bbf9716e
+notes=Inspector keeps 5 FX slots with a + button under slot 5 - click to reveal the next slot or drag a plugin onto the + and it auto-creates (max 25 on every mixer track). Input is in the inspector under the colors. Output is at the bottom of every mixer track: inserts say OUT None, only 1 track can claim OUT Interface.
+sha256=a3b0c09cb6c294e3bd157fb83bf4a69e6e649f9b625ef2589efb1d1c000e4c74
