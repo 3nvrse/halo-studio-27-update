@@ -1,5 +1,5 @@
-version=1.28.41
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.41.zip.b64.part
+version=1.28.42
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.42.zip.b64.part
 parts=10
-notes=Vertical scroll on the mixer: a scrollbar next to the inspector - drag it up/down to run through the inserts, click its track to jump. Mouse wheel over the mixer scrolls the inserts too (Shift+wheel pages, tilt wheel works). Fader wheel-trim and inspector slot wheel are unchanged.
-sha256=f90d4b4c66b89e56728a426de53268c77d1d2ecee714acce054a238e6eebfc66
+notes=Converted file drops into an empty track lane when Convert finishes - never stacked on a busy lane. It uses an existing empty lane that is not armed and has no FX chain, or makes a brand-new track under the others. The lane is selected and scrolled into view, and the status line says which empty track it landed on. If all 25 tracks are busy it stays saved in Documents\3nvrse DAW\converted instead of stacking.
+sha256=659f560d6c716328bdf9968f0f4a97b799e02cb43980cc54dd76d524595a2c84
