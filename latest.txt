@@ -1,5 +1,5 @@
-version=1.28.45
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.45.zip.b64.part
+version=1.28.46
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.46.zip.b64.part
 parts=10
-notes=Convert age-restricted: one-time SIGNIN window, no cookies.txt, browser-lock fix
-sha256=856f04a19a24946888c0a92c7ab34bb41cdcb8dabc1d36991b4d98ec9503a879
+notes=Convert SIGNIN fix: plain Edge sign-in window (Google blocked the automated one), sign in then close window
+sha256=1553be466111e510c38b24479772d22cbe33bc6d35d8e4f559dc72897d3c048a
