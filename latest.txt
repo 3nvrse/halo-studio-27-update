@@ -1,5 +1,5 @@
-version=1.28.72
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.72.zip.b64.part
+version=1.28.73
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.73.zip.b64.part
 parts=10
-notes=Mixer stays docked full-width at the bottom like the preview, never floating: old saved floating state is ignored, dragging/double-clicking the mixer header no longer floats it, strip width reset to auto so Master + 10 inserts fill the width. Color removed from inspector and Color presets submenu removed; color change only via right-click Color wheel.
-sha256=4fcfc0636702ff6dc1b6721c95ba3ed0415b9f637e7642d18f470878c7696dfd
+notes=Mixer tracks fixed: narrow solid uniform strips (Master + 10 fill the width, wider screens show more inserts instead of wider strips), one even subtle tint over the whole strip with no purple patch behind the meter or routing cell, meter light inside the bar with hot core, fader lit from within, clean routing jacks and cable under each strip.
+sha256=d0773101dc9b9dadd7f025a16b51b001e1e8cb25143477b3b21da3047c762e17
