@@ -1,5 +1,5 @@
-version=1.28.42
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.42.zip.b64.part
+version=1.28.43
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.43.zip.b64.part
 parts=10
-notes=Converted file drops into an empty track lane when Convert finishes - never stacked on a busy lane. It uses an existing empty lane that is not armed and has no FX chain, or makes a brand-new track under the others. The lane is selected and scrolled into view, and the status line says which empty track it landed on. If all 25 tracks are busy it stays saved in Documents\3nvrse DAW\converted instead of stacking.
-sha256=659f560d6c716328bdf9968f0f4a97b799e02cb43980cc54dd76d524595a2c84
+notes=Convert progress card + download fixes
+sha256=31da56a5bbe39cb34dad3edd33a3b3ea342480ce2370a649be38cd83851a78b6
