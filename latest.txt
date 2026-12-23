@@ -1,5 +1,5 @@
-version=1.28.99
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.99.zip.b64.part
+version=1.29.0
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.29.0.zip.b64.part
 parts=10
-notes=PDC plugin delay compensation, plugin crash guard (auto-bypass), VST3 hosting, project format versioning safety. Windows x64 only.
-sha256=87a3e07325d87a8c5a1ef47d2b033151e9c38ffb72036f267c1395775e36fe72
+notes=Silent auto-update: Halo checks on launch and every 6 hours, downloads and verifies in the background, installs when you close it. No UPDATE click needed after this one. Windows x64 only.
+sha256=c17ea4fa812d84379ba9e4d063c90e1fc01e1348b9a7e317fd3321269c9b7df0
