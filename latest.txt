@@ -1,5 +1,5 @@
-version=1.28.73
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.73.zip.b64.part
+version=1.28.74
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.74.zip.b64.part
 parts=10
-notes=Mixer tracks fixed: narrow solid uniform strips (Master + 10 fill the width, wider screens show more inserts instead of wider strips), one even subtle tint over the whole strip with no purple patch behind the meter or routing cell, meter light inside the bar with hot core, fader lit from within, clean routing jacks and cable under each strip.
-sha256=d0773101dc9b9dadd7f025a16b51b001e1e8cb25143477b3b21da3047c762e17
+notes=Wire and cables back to how they were: lively hanging neon cable with spring sway and sag bounce, small black plugs seated in the jack holes, glow by send level (0% ember, 100% strong, 125% hottest) fading along the cable and flowing cable to cable, sidechain cable amber with the same motion. Patchbay row height restored so the cable actually hangs below the plugs again.
+sha256=18ac97d3143e4b40483a0ab2c34726f1132b5c0af5c2ed8ac24e48fe65fd95e4
