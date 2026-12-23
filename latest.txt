@@ -1,5 +1,5 @@
-version=1.28.70
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.70.zip.b64.part
+version=1.28.72
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.72.zip.b64.part
 parts=10
-notes=Color wheel in inspector and right-click menu of every mixer track, Master, and playlist header: choose any color for track/clip/strip. IN dropdown Mono 1/Mono 2/Stereo/None, OUT dropdown Interface/None in inspector.
-sha256=fb824630cb549b1b45a491c5f17ade3bc96e9ea3603898cd42a8db2bb3f8419d
+notes=Mixer stays docked full-width at the bottom like the preview, never floating: old saved floating state is ignored, dragging/double-clicking the mixer header no longer floats it, strip width reset to auto so Master + 10 inserts fill the width. Color removed from inspector and Color presets submenu removed; color change only via right-click Color wheel.
+sha256=4fcfc0636702ff6dc1b6721c95ba3ed0415b9f637e7642d18f470878c7696dfd
