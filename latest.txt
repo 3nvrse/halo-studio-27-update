@@ -1,5 +1,5 @@
-version=1.28.32
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.32.zip.b64.part
+version=1.28.34
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.34.zip.b64.part
 parts=10
-notes=Window title is Halo Studio 27 now, so hovering the taskbar thumbnail (the small preview) shows the name. Name still stays off the DAW interface itself.
-sha256=84e67b42d31d4adcfdb3c8b922b3bafea9ed54abd575e422157d2fda8627a6a4
+notes=25 FX slots on every mixer track (Master too) - wheel over the empty slots to scroll all 25, inspector shows how many are used. Also: right-click the plug for sidechain mode and the level still drags up/down in that mode, percentage on top is the real sidechain level.
+sha256=80f8da608b2762a8e6753f4607a9602ce1b82525c94a2bdfb2599a01bbf9716e
