@@ -1,5 +1,5 @@
-version=1.28.57
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.57.zip.b64.part
+version=1.28.58
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.58.zip.b64.part
 parts=10
-notes=Preview v12 layout: docked mixer, clean top bar, solid boxes, metro/play/unroute/scroll fixes
-sha256=ccabe5ea57e57b5596a21a2c2b538dad860b5c3b6385505b86b68aba20b9b5a6
+notes=Playhead glow only while playing, green trails fixed
+sha256=78eec9a28d293f8bd769fbf28b2576b98bd2b1968a47c4969f11e2c0ac199dc6
