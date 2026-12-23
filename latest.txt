@@ -1,5 +1,5 @@
-version=1.28.88
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.88.zip.b64.part
+version=1.28.90
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.90.zip.b64.part
 parts=10
-notes=Meter version 42 Red Peak Cap, picked from the 50-version sheet: neon lime meter bars with amber top zone and a red peak-hold cap line on mixer and horizontal meters. Knobs and faders untouched.
-sha256=8ad4e1fdafeec12f3d7b601a9ed083d4eec228261a2a24c96cbf76c8915bfcff
+notes=Mixer chrome micro-details: condensed typography (Roboto Condensed/Arial Narrow/Segoe UI) on strip headers, PAN/WID, dB scales and slot titles; numeric readouts in recessed #181D21 wells; active-only routing cables - selected/hovered strip bright green 1.75px, others dimmed to 22%, arrow + send-level ring on active sockets; selected strip #3E4850 with 1px #5D6B76 border, inactive #343D44 with #181D21 hairlines, square mute LED above PAN. Includes v1.28.89 atomic save. 5-slot rack, meter 42, fader caps, PAN/SEP and all audio untouched.
+sha256=f18b08c251b0c43798f15c4456c98ef341d7c056e81bdc20608d88b6d974b2c0
