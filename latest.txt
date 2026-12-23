@@ -1,5 +1,5 @@
-version=1.28.87
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.87.zip.b64.part
+version=1.28.88
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.88.zip.b64.part
 parts=10
-notes=Waveforms are accurate now: true full scale (0 dB peak reaches the top of the clip, was drawn about 3.3 dB too small), exact min/max of every sample each pixel covers (transients no longer skipped when zoomed out), fades and time-stretch shown as they sound, live recording waveform uses the true peak across each pixel. Same thin pale FL-style look.
-sha256=eec9387935e32b99676bef5291e675fdefe2202fa0ea46be75171a609c1511e0
+notes=Meter version 42 Red Peak Cap, picked from the 50-version sheet: neon lime meter bars with amber top zone and a red peak-hold cap line on mixer and horizontal meters. Knobs and faders untouched.
+sha256=8ad4e1fdafeec12f3d7b601a9ed083d4eec228261a2a24c96cbf76c8915bfcff
