@@ -1,5 +1,5 @@
-version=1.28.55
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.55.zip.b64.part
+version=1.28.57
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.57.zip.b64.part
 parts=10
-notes=Solid mixer boxes, top MASTER bar removed, metronome + play + click-to-unroute fixes
-sha256=6b3998e282e91ec624cb6881ddb8e5a58a58e2af5b11c86e9f620307473cac6a
+notes=Preview v12 layout: docked mixer, clean top bar, solid boxes, metro/play/unroute/scroll fixes
+sha256=ccabe5ea57e57b5596a21a2c2b538dad860b5c3b6385505b86b68aba20b9b5a6
