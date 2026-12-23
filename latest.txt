@@ -1,5 +1,5 @@
-version=1.28.78
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.78.zip.b64.part
+version=1.28.79
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.79.zip.b64.part
 parts=10
-notes=Mixer channel consistency: inactive inserts complete strips, PAN/WID labels, lighter meter wells, inspector empty slots aligned. Cables and wide layout preserved.
-sha256=2449c3d761d24c310196f7a7df9f9009a8a134ef14cc60a22d546655387e48ec
+notes=Knowledge base + fader/meter: smooth gradient meter/fader (no bands), two-face ridged cap contact shadow, predictable 24dB/s meter release peak hold. Cables/audio preserved.
+sha256=4a17595c63ef0d24b2273c7604a0405b2e0606b41e9231a95c21a8ab24bbd479
