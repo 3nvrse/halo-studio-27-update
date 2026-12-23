@@ -1,5 +1,5 @@
-version=1.28.86
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.86.zip.b64.part
+version=1.28.87
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.87.zip.b64.part
 parts=10
-notes=Routed mono input levels fixed: default 0 dB fader now passes audio at true unity, so a track routed into another track at default settings meters the same level on both tracks (was losing about 1.4 dB per routed hop).
-sha256=3024940c1012b1ab14a6ef7daf94b8a3269e340a62a28f5cf48cd6207afbf374
+notes=Waveforms are accurate now: true full scale (0 dB peak reaches the top of the clip, was drawn about 3.3 dB too small), exact min/max of every sample each pixel covers (transients no longer skipped when zoomed out), fades and time-stretch shown as they sound, live recording waveform uses the true peak across each pixel. Same thin pale FL-style look.
+sha256=eec9387935e32b99676bef5291e675fdefe2202fa0ea46be75171a609c1511e0
