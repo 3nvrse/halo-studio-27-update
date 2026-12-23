@@ -1,5 +1,5 @@
-version=1.28.61
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.61.zip.b64.part
+version=1.28.64
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.64.zip.b64.part
 parts=10
-notes=Smooth interpolated playhead + hold-drag scrub both ways release resumes snap beat Alt free; loop only from Loop button markers set region; mixer windowed reflow; meter+fader inner light hot core; FX slots plain Slot 1..; preview v12 match, loop region, glow only playing no trails.
-sha256=317e5daa746b77cf2dfce2e4b76cc6fedbbdf546b3280b7b6308376a5ef797eb
+notes=Loop markers hidden until Loop ON (region remembered), Loop OFF plays whole timeline ignoring markers. Top-bar lime positional playhead line following playlist playhead with loop region segment. Smoother movement: vsync-aligned frame pacing at monitor Hz, one paint pass per frame, synchronous present, idle meters no longer repaint at 144Hz, cable animates every refresh, smooth glide playlist/horizontal scroll, playhead hold-drag glides with hand no snap jumping (subtle beat snap on release, Alt exact), drag/wheel narrow repaints.
+sha256=80ac965f9317f9f72b63b48c80eb59ccfbdb1016ae5556a7581a636c5a8e962a
