@@ -1,5 +1,5 @@
-version=1.28.26
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.26.zip.b64.part
+version=1.28.27
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.27.zip.b64.part
 parts=10
-notes=Butter drags: floating mixer moves as a cached picture, every drag repaints only what it touches, native DPI sharpness (no stretch blur).
-sha256=3b07fd450d4d3580439f59d1c1bc47d1c544559d548a56c5926258316e6eee22
+notes=Real studio look: warm brushed-metal console, cream scribble strips, brass rail, amber LCD/playhead, small black plugs seated in jack holes, neon cable hangs naturally and its glow follows the send level (fades along the cable and flows cable to cable).
+sha256=caa20a32d9d049624caa9c79ad16eb43635fc8889b49e914175a9a0c6480cbcd
