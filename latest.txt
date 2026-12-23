@@ -1,5 +1,5 @@
-version=1.28.29
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.29.zip.b64.part
+version=1.28.31
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.31.zip.b64.part
 parts=10
-notes=Send knobs removed: click the plug to send, drag the plugged-in jack light for level with the percentage on top of it (lights up while you move it, 0% = sidechain), right-click plug to unplug, double-left plug for sidechain. Pan/stereo knob percentage shows while moving. UPDATE/Undo/Redo buttons resized to fill their header area.
-sha256=7bc6d82935364fccd902e9a461af5e6e9c31c74524e0da3209755a6e915d232a
+notes=UPDATE/Undo/Redo buttons resized to fit their header area on one grid. Input moved to the top of every mixer track: click IN on any insert to choose None / Mono 1 / Mono 2 / Stereo for that track (right-click/wheel goes back, double-click resets Mono 1); the armed track's input is what records, saved per track. Master top is OUT: Interface / None - only Master sends to the interface, inserts route to Master or sends only. Header IN button removed.
+sha256=4a6dcdfb09df2ff303c1dee17a828493e1b485733a33a9278ffba25900095e4a
