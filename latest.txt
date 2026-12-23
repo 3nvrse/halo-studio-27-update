@@ -1,5 +1,5 @@
-version=1.28.49
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.49.zip.b64.part
+version=1.28.51
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.51.zip.b64.part
 parts=10
-notes=Convert prompt now defaults to SIGNIN instead of NONE - just hit Enter
-sha256=5cadea52a3fc87a11b34f241d69b31e66062a1857964e7a7801667e1362ae0a0
+notes=Built-in converter deleted - Convert opens pullmp3.cc in Edge, finished MP3 auto-drops into closest empty lane
+sha256=78af7706a7c1b8c7449455c46f8a3f6b03d9d2a1e4fd7a10e87c1bdaea149aae
