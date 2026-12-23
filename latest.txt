@@ -1,5 +1,5 @@
-version=1.29.1
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.29.1.zip.b64.part
+version=1.29.2
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.29.2.zip.b64.part
 parts=10
-notes=Whole-DAW FL visual tuning: blue-grey matte panels, crisp 3px bevels and dark hairlines across playlist, piano roll, channel rack, browser, top bar, mixer, inspector, plugin windows, menus and dialogs. Layout, audio, routing and silent auto-update unchanged. Windows x64 only.
-sha256=7545b3c150bdd73e97eac9bb9889d2d91745e3e4fc7d5404063d488bd8b1d5b1
+notes=FL chrome pass 2: icon toolbar, narrower playlist headers, docked panels, custom menus/dialogs, hint panel. Silent auto-update. Windows x64 only.
+sha256=03736e953478f51a8505b698d9242fc6c3a2ffb88f2d1c5d9ca500033342b9e0
