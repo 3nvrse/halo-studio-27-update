@@ -1,5 +1,5 @@
-version=1.28.35
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.35.zip.b64.part
+version=1.28.36
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.36.zip.b64.part
 parts=10
-notes=Inspector keeps 5 FX slots with a + button under slot 5 - click to reveal the next slot or drag a plugin onto the + and it auto-creates (max 25 on every mixer track). Input is in the inspector under the colors. Output is at the bottom of every mixer track: inserts say OUT None, only 1 track can claim OUT Interface.
-sha256=a3b0c09cb6c294e3bd157fb83bf4a69e6e649f9b625ef2589efb1d1c000e4c74
+notes=Recording never goes over a take you already did - if the armed track already has a clip in the way, the new take records on another track (next clear one, or a fresh auto-created track) and you drag it where you want. Drag a playlist track header up or down to reorder tracks - playlist and mixer move together, clips/FX/routing kept, Ctrl+Z undoes.
+sha256=736e7a7e00475737209398b8e011912b47abb8b05d32e2a29c05e33608de5889
