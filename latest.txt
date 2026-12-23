@@ -1,5 +1,5 @@
-version=1.28.36
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.36.zip.b64.part
+version=1.28.37
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.37.zip.b64.part
 parts=10
-notes=Recording never goes over a take you already did - if the armed track already has a clip in the way, the new take records on another track (next clear one, or a fresh auto-created track) and you drag it where you want. Drag a playlist track header up or down to reorder tracks - playlist and mixer move together, clips/FX/routing kept, Ctrl+Z undoes.
-sha256=736e7a7e00475737209398b8e011912b47abb8b05d32e2a29c05e33608de5889
+notes=Vertical playlist scroll: wheel over the playlist or drag the scrollbar on its right edge (Shift+wheel = timeline sideways, Ctrl+wheel = zoom); rows keep a readable height instead of crushing. Clicking an empty lane no longer makes a track - only the empty header on the left (or the +) does. Rename only by double-clicking directly on the track header name.
+sha256=e9df823f97aa79f7d15aecb537e43df719d56ea1c4729e73802c31f91d183805
