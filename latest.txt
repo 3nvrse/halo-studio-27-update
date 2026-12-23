@@ -1,5 +1,5 @@
-version=1.28.24
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.24.zip.b64.part
+version=1.28.25
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.25.zip.b64.part
 parts=10
-notes=Drag the right edge of any mixer track to resize every track (200-380px, saved for next open; double-click the edge for auto size). The fader no longer covers the meter on narrow tracks. All drags are smoother - only the area you are dragging repaints.
-sha256=caaae0267e622c3c248c6025de98d6688e492f3bd42089f6368446c4761258cc
+notes=Meter numbers no longer cover the buttons. Scale numbers stay in their own column beside the meter, shrink on narrow tracks, and drop out on short meters instead of stacking over the M/S, MONO/PREVIEW and FX buttons - buttons now redraw on top after every meter repaint.
+sha256=3503215b7da60dcf98369af532b858c523a069824f85c26ec107cd97757be936
