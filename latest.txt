@@ -1,5 +1,5 @@
-version=1.28.51
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.51.zip.b64.part
+version=1.28.53
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.53.zip.b64.part
 parts=10
-notes=Built-in converter deleted - Convert opens pullmp3.cc in Edge, finished MP3 auto-drops into closest empty lane
-sha256=78af7706a7c1b8c7449455c46f8a3f6b03d9d2a1e4fd7a10e87c1bdaea149aae
+notes=FL-study look + working menus + jack click route/unroute (no arrow pill)
+sha256=d8a08ea6d8bb1960b2fa5d700a170758bbe22df3d755379a44d4587421093e74
