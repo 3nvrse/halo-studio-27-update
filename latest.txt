@@ -1,5 +1,5 @@
-version=1.28.79
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.79.zip.b64.part
+version=1.28.80
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.80.zip.b64.part
 parts=10
-notes=Knowledge base + fader/meter: smooth gradient meter/fader (no bands), two-face ridged cap contact shadow, predictable 24dB/s meter release peak hold. Cables/audio preserved.
-sha256=4a17595c63ef0d24b2273c7604a0405b2e0606b41e9231a95c21a8ab24bbd479
+notes=Copilot fader tweak applied: softer fader glow bloom + controlled cap bevel highlight, on neon LCD-style meter/fader glow. Numbers untouched, cables/audio preserved.
+sha256=0272d4a3f0408ae9c1cc502fac5208156b72a019ee01900370ee6df67e08afd8
