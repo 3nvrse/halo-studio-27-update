@@ -1,5 +1,5 @@
-version=1.29.2
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.29.2.zip.b64.part
+version=1.29.3
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.29.3.zip.b64.part
 parts=10
-notes=FL chrome pass 2: icon toolbar, narrower playlist headers, docked panels, custom menus/dialogs, hint panel. Silent auto-update. Windows x64 only.
-sha256=03736e953478f51a8505b698d9242fc6c3a2ffb88f2d1c5d9ca500033342b9e0
+notes=FL loop pass: draggable dock zones with highlight, top hint panel, Halo dialogs, crisper icons, playlist/piano/rack polish. Silent auto-update. Windows x64 only.
+sha256=58febe28d5a435cb5ab26dfa39b3caae376b3729d8207f02470c61918fb2c01c
