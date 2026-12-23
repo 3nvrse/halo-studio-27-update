@@ -1,5 +1,5 @@
-version=1.28.77
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.77.zip.b64.part
+version=1.28.78
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.78.zip.b64.part
 parts=10
-notes=Recorded takes and bundled clips now save as 24-bit WAV (was 16-bit). Export choices unchanged.
-sha256=98b19b80e6a5df08675a5929310d6512574f7dc213d4796584925e14660e4449
+notes=Mixer channel consistency: inactive inserts complete strips, PAN/WID labels, lighter meter wells, inspector empty slots aligned. Cables and wide layout preserved.
+sha256=2449c3d761d24c310196f7a7df9f9009a8a134ef14cc60a22d546655387e48ec
