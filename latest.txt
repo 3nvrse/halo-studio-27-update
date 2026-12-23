@@ -1,5 +1,5 @@
-version=1.28.27
-url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.27.zip.b64.part
+version=1.28.28
+url=https://raw.githubusercontent.com/3nvrse/halo-studio-27-update/main/Halo-Studio-27-v1.28.28.zip.b64.part
 parts=10
-notes=Real studio look: warm brushed-metal console, cream scribble strips, brass rail, amber LCD/playhead, small black plugs seated in jack holes, neon cable hangs naturally and its glow follows the send level (fades along the cable and flows cable to cable).
-sha256=caa20a32d9d049624caa9c79ad16eb43635fc8889b49e914175a9a0c6480cbcd
+notes=No letters or buttons overlapping at any size: header buttons scale to the window with short labels, track name and M/S/arm never collide (short rows put buttons beside the name), OUT/autosave labels moved clear, mixer header info only shows when it fully fits, audio/AI panels fit above the status bar with rows that shrink on short windows, browser/rack rows keep clear of footers and buttons, and all single-line text ellipsizes inside its own box.
+sha256=b22d18b996e6b09aedd8f9bd9618bb62082572b0c81a99a83944195dc92d8cfc
